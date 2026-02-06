@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.dist/
+build/
+.venv/
+venv/
+.env
+
+# PyTorch/transformers cache
+.cache/
+**/__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node/Next
+node_modules/
+.next/
+out/
+.npm/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Data/artifacts
+backend/app/ocr/checkpoints/
+backend/app/storage/output/
+results/results.md
+
+# Local env
+.env.local
+.env.*
