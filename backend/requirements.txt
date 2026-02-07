@@ -8,3 +8,5 @@ jiwer
 pydantic
 accelerate
 tiktoken
+sentencepiece
+protobuf
